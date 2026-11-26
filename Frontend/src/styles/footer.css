@@ -1,0 +1,296 @@
+/* ==================================================
+   CAMPUSHIRE FOOTER
+================================================== */
+
+.footer {
+  width: 100%;
+
+  margin-top: 80px;
+
+  background: #111827;
+
+  color: #ffffff;
+}
+
+
+/* ==================================================
+   FOOTER CONTAINER
+================================================== */
+
+.footer-container {
+  width: 90%;
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  padding: 65px 0 50px;
+
+  display: grid;
+
+  grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
+
+  gap: 50px;
+}
+
+
+/* ==================================================
+   FOOTER BRAND
+================================================== */
+
+.footer-logo {
+  display: inline-block;
+
+  margin-bottom: 18px;
+
+  color: #ffffff;
+
+  text-decoration: none;
+
+  font-size: 30px;
+
+  font-weight: 800;
+
+  letter-spacing: -0.5px;
+}
+
+.footer-logo span {
+  color: #818cf8;
+}
+
+.footer-brand p {
+  max-width: 330px;
+
+  margin: 0 0 22px;
+
+  color: #9ca3af;
+
+  font-size: 14px;
+
+  line-height: 1.7;
+}
+
+
+/* ==================================================
+   SOCIAL ICONS
+================================================== */
+
+.footer-socials {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+}
+
+.footer-socials a {
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 8px;
+
+  background: #1f2937;
+
+  color: #d1d5db;
+
+  text-decoration: none;
+
+  font-size: 17px;
+
+  transition: all 0.25s ease;
+}
+
+.footer-socials a:hover {
+  background: #4f46e5;
+
+  color: #ffffff;
+
+  transform: translateY(-3px);
+}
+
+
+/* ==================================================
+   FOOTER COLUMNS
+================================================== */
+
+.footer-column h3 {
+  margin: 0 0 20px;
+
+  color: #ffffff;
+
+  font-size: 17px;
+
+  font-weight: 700;
+}
+
+.footer-column ul {
+  margin: 0;
+
+  padding: 0;
+
+  list-style: none;
+}
+
+.footer-column li {
+  margin-bottom: 12px;
+}
+
+.footer-column li a {
+  color: #9ca3af;
+
+  text-decoration: none;
+
+  font-size: 14px;
+
+  transition: color 0.2s ease;
+}
+
+.footer-column li a:hover {
+  color: #818cf8;
+}
+
+
+/* ==================================================
+   CONTACT
+================================================== */
+
+.footer-contact {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 16px;
+}
+
+.footer-contact div {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 11px;
+
+  color: #9ca3af;
+
+  font-size: 14px;
+
+  line-height: 1.5;
+}
+
+.footer-contact svg {
+  flex-shrink: 0;
+
+  margin-top: 3px;
+
+  color: #818cf8;
+}
+
+
+/* ==================================================
+   FOOTER BOTTOM
+================================================== */
+
+.footer-bottom {
+  width: 90%;
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  padding: 22px 0;
+
+  border-top: 1px solid #374151;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 20px;
+}
+
+.footer-bottom p {
+  margin: 0;
+
+  color: #9ca3af;
+
+  font-size: 13px;
+}
+
+.footer-bottom-links {
+  display: flex;
+
+  gap: 25px;
+}
+
+.footer-bottom-links a {
+  color: #9ca3af;
+
+  text-decoration: none;
+
+  font-size: 13px;
+
+  transition: color 0.2s ease;
+}
+
+.footer-bottom-links a:hover {
+  color: #ffffff;
+}
+
+
+/* ==================================================
+   RESPONSIVE
+================================================== */
+
+@media (max-width: 900px) {
+
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 40px;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .footer {
+    margin-top: 55px;
+  }
+
+  .footer-container {
+    width: 92%;
+
+    grid-template-columns: 1fr;
+
+    padding: 45px 0 35px;
+
+    gap: 35px;
+  }
+
+  .footer-brand p {
+    max-width: 100%;
+  }
+
+  .footer-bottom {
+    width: 92%;
+
+    flex-direction: column;
+
+    text-align: center;
+
+    padding: 20px 0;
+  }
+
+  .footer-bottom-links {
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 15px;
+  }
+
+}

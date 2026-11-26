@@ -1,0 +1,256 @@
+/* ========================================
+   CAMPUSHIRE HOME PAGE — RESPONSIVE CSS
+======================================== */
+
+.home-page {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  margin: 0 auto;
+  overflow-x: clip;
+  color: #1e293b;
+  box-sizing: border-box;
+}
+
+.home-page *,
+.home-page *::before,
+.home-page *::after {
+  box-sizing: border-box;
+}
+
+.home-page section {
+  width: 100%;
+  min-width: 0;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 64px 5%;
+}
+
+.home-page section h2 {
+  margin: 0 0 32px;
+  color: #0f172a;
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  line-height: 1.3;
+  font-weight: 750;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+/* Search section */
+
+.home-page .search-section {
+  position: relative;
+  z-index: 1;
+  background: #f8fafc;
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+.home-page .search-section h2 {
+  margin-bottom: 24px;
+}
+
+.home-page .search-section > * {
+  max-width: 100%;
+}
+
+/* Company cards */
+
+.home-page .company-section {
+  background: #ffffff;
+}
+
+.home-page .company-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  width: 100%;
+  align-items: stretch;
+}
+
+.home-page .company-grid > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
+/* Latest jobs */
+
+.home-page .jobs-section {
+  background: #f8fafc;
+}
+
+.home-page .jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  width: 100%;
+  align-items: stretch;
+}
+
+.home-page .jobs-grid > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.home-page .jobs-section > p {
+  text-align: center;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+}
+
+/* Features */
+
+.home-page .features-section {
+  background: #ffffff;
+}
+
+.home-page .features-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+  width: 100%;
+  align-items: stretch;
+}
+
+.home-page .feature-card {
+  min-width: 0;
+  padding: 28px 22px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.045);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.home-page .feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.09);
+}
+
+.home-page .feature-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  margin-bottom: 18px;
+  background: #eef2ff;
+  border-radius: 14px;
+  font-size: 27px;
+}
+
+.home-page .feature-card h3 {
+  margin: 0 0 12px;
+  color: #0f172a;
+  font-size: 1.1rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.home-page .feature-card p {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.95rem;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+  .home-page section {
+    padding: 52px 4%;
+  }
+
+  .home-page .company-grid,
+  .home-page .jobs-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .home-page .features-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .home-page section {
+    padding: 38px 16px;
+  }
+
+  .home-page section h2 {
+    margin-bottom: 24px;
+    font-size: 1.55rem;
+  }
+
+  .home-page .search-section {
+    padding: 32px 16px;
+  }
+
+  .home-page .search-section h2 {
+    margin-bottom: 20px;
+  }
+
+  .home-page .company-grid,
+  .home-page .jobs-grid,
+  .home-page .features-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .home-page .feature-card {
+    padding: 22px 20px;
+  }
+
+  .home-page .feature-icon {
+    width: 48px;
+    height: 48px;
+    font-size: 24px;
+    margin-bottom: 14px;
+  }
+
+  .home-page .feature-card h3 {
+    font-size: 1.05rem;
+  }
+
+  .home-page .feature-card p {
+    font-size: 0.92rem;
+  }
+}
+
+/* Very small phones */
+
+@media (max-width: 360px) {
+  .home-page section {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .home-page .search-section {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .home-page section h2 {
+    font-size: 1.35rem;
+  }
+
+  .home-page .feature-card {
+    padding: 18px 16px;
+  }
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+  .home-page .feature-card {
+    transition: none;
+  }
+
+  .home-page .feature-card:hover {
+    transform: none;
+  }
+}

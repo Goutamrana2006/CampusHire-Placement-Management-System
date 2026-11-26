@@ -1,0 +1,217 @@
+/* ==================================================
+   COMPANY CARD
+================================================== */
+
+.company-card {
+  width: 100%;
+
+  padding: 25px;
+
+  background: #ffffff;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 14px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+
+  transition: all 0.25s ease;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.company-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+
+  border-color: #c7d2fe;
+}
+
+
+/* ==================================================
+   COMPANY HEADER
+================================================== */
+
+.company-card-header {
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+
+  margin-bottom: 20px;
+}
+
+
+/* ==================================================
+   COMPANY LOGO
+================================================== */
+
+.company-logo {
+  width: 65px;
+  height: 65px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background: #eef2ff;
+
+  color: #4f46e5;
+
+  overflow: hidden;
+
+  font-size: 28px;
+}
+
+.company-logo img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+
+  padding: 8px;
+}
+
+
+/* ==================================================
+   COMPANY TITLE
+================================================== */
+
+.company-card-title {
+  min-width: 0;
+}
+
+.company-card-title h3 {
+  margin: 0 0 5px;
+
+  color: #111827;
+
+  font-size: 20px;
+
+  font-weight: 700;
+}
+
+.company-card-title span {
+  color: #4f46e5;
+
+  font-size: 14px;
+
+  font-weight: 600;
+}
+
+
+/* ==================================================
+   DESCRIPTION
+================================================== */
+
+.company-description {
+  margin: 0 0 20px;
+
+  color: #6b7280;
+
+  font-size: 14px;
+
+  line-height: 1.6;
+
+  min-height: 45px;
+}
+
+
+/* ==================================================
+   COMPANY INFO
+================================================== */
+
+.company-info {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 10px;
+
+  margin-bottom: 22px;
+}
+
+.company-info div {
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  color: #6b7280;
+
+  font-size: 14px;
+}
+
+.company-info svg {
+  width: 15px;
+
+  color: #4f46e5;
+}
+
+
+/* ==================================================
+   BUTTON
+================================================== */
+
+.company-card-button {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+
+  padding: 11px 16px;
+
+  margin-top: auto;
+
+  border-radius: 8px;
+
+  background: #4f46e5;
+
+  color: #ffffff;
+
+  text-decoration: none;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  transition: all 0.2s ease;
+}
+
+.company-card-button:hover {
+  background: #4338ca;
+
+  transform: translateY(-1px);
+}
+
+
+/* ==================================================
+   MOBILE
+================================================== */
+
+@media (max-width: 600px) {
+  .company-card {
+    padding: 20px;
+  }
+
+  .company-logo {
+    width: 55px;
+    height: 55px;
+
+    font-size: 24px;
+  }
+
+  .company-card-title h3 {
+    font-size: 18px;
+  }
+}

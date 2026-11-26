@@ -1,0 +1,647 @@
+/* ==================================================
+   CAMPUSHIRE APPLY JOB
+================================================== */
+
+.apply-job-page {
+  min-height: 100vh;
+  background: #f8fafc;
+}
+
+.apply-job-container {
+  width: 90%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+
+/* ================= HEADER ================= */
+
+.apply-job-header {
+  padding: 35px 0 45px;
+
+  background: linear-gradient(
+    135deg,
+    #eef2ff,
+    #ffffff,
+    #f5f3ff
+  );
+
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.back-to-company {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  margin-bottom: 30px;
+
+  color: #4f46e5;
+
+  text-decoration: none;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.apply-job-title {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.apply-job-icon {
+  width: 70px;
+  height: 70px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 16px;
+
+  background: #4f46e5;
+  color: white;
+
+  font-size: 28px;
+}
+
+.apply-job-title span {
+  color: #4f46e5;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: 1px;
+}
+
+.apply-job-title h1 {
+  margin: 6px 0;
+
+  color: #111827;
+
+  font-size: 32px;
+}
+
+.apply-job-title p {
+  margin: 0;
+
+  color: #6b7280;
+
+  font-size: 14px;
+}
+
+
+/* ================= MAIN ================= */
+
+.apply-job-main {
+  padding: 45px 0 80px;
+}
+
+.apply-layout {
+  display: grid;
+
+  grid-template-columns: 300px 1fr;
+
+  gap: 25px;
+
+  align-items: start;
+}
+
+
+/* ================= SUMMARY ================= */
+
+.job-summary {
+  padding: 25px;
+
+  background: white;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 15px;
+}
+
+.job-summary h2 {
+  margin: 0 0 25px;
+
+  color: #111827;
+
+  font-size: 20px;
+}
+
+.summary-item {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 15px 0;
+
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.summary-item:last-child {
+  border-bottom: none;
+}
+
+.summary-item > svg {
+  color: #4f46e5;
+
+  font-size: 17px;
+}
+
+.summary-item div {
+  display: flex;
+  flex-direction: column;
+
+  gap: 4px;
+}
+
+.summary-item span {
+  color: #9ca3af;
+
+  font-size: 10px;
+}
+
+.summary-item strong {
+  color: #111827;
+
+  font-size: 12px;
+}
+
+
+/* ================= FORM CARD ================= */
+
+.application-form-card {
+  padding: 35px;
+
+  background: white;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 15px;
+
+  box-shadow:
+    0 10px 30px rgba(15, 23, 42, 0.04);
+}
+
+.form-heading {
+  margin-bottom: 30px;
+}
+
+.form-heading span {
+  color: #4f46e5;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: 1px;
+}
+
+.form-heading h2 {
+  margin: 7px 0;
+
+  color: #111827;
+
+  font-size: 25px;
+}
+
+.form-heading p {
+  margin: 0;
+
+  color: #6b7280;
+
+  font-size: 13px;
+}
+
+
+/* ================= FORM ================= */
+
+.form-row {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 18px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: flex;
+
+  align-items: center;
+
+  gap: 7px;
+
+  margin-bottom: 8px;
+
+  color: #374151;
+
+  font-size: 12px;
+
+  font-weight: 600;
+}
+
+.form-group label svg {
+  color: #4f46e5;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  padding: 12px 13px;
+
+  border: 1px solid #d1d5db;
+
+  border-radius: 8px;
+
+  outline: none;
+
+  background: #ffffff;
+
+  color: #111827;
+
+  font-size: 12px;
+
+  font-family: inherit;
+
+  transition: 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #4f46e5;
+
+  box-shadow:
+    0 0 0 3px rgba(79, 70, 229, 0.08);
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.form-group small {
+  display: block;
+
+  margin-top: 7px;
+
+  color: #9ca3af;
+
+  font-size: 10px;
+}
+
+
+/* ================= RESUME ================= */
+
+.resume-upload {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 10px;
+
+  border: 1px dashed #c7d2fe;
+
+  border-radius: 8px;
+
+  background: #f8faff;
+}
+
+.resume-upload > svg {
+  color: #4f46e5;
+
+  font-size: 20px;
+}
+
+
+/* ================= ACTIONS ================= */
+
+.form-actions {
+  display: flex;
+
+  justify-content: flex-end;
+
+  gap: 12px;
+
+  margin-top: 30px;
+
+  padding-top: 25px;
+
+  border-top: 1px solid #e5e7eb;
+}
+
+.cancel-button,
+.submit-application {
+  padding: 11px 20px;
+
+  border-radius: 8px;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  cursor: pointer;
+}
+
+.cancel-button {
+  border: 1px solid #d1d5db;
+
+  background: white;
+
+  color: #374151;
+}
+
+.submit-application {
+  border: none;
+
+  background: #4f46e5;
+
+  color: white;
+}
+
+.submit-application:hover {
+  background: #4338ca;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 850px) {
+
+  .apply-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .job-summary {
+    order: 2;
+  }
+
+  .application-form-card {
+    order: 1;
+  }
+}
+
+
+@media (max-width: 600px) {
+
+  .apply-job-container {
+    width: 92%;
+  }
+
+  .apply-job-title {
+    align-items: flex-start;
+  }
+
+  .apply-job-icon {
+    width: 55px;
+    height: 55px;
+
+    font-size: 20px;
+  }
+
+  .apply-job-title h1 {
+    font-size: 25px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .application-form-card {
+    padding: 22px;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+
+  .cancel-button,
+  .submit-application {
+    text-align: center;
+  }
+}
+
+/* ================= IMPROVEMENTS ================= */
+
+/* Prevent form fields from overflowing */
+.form-group {
+  min-width: 0;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  max-width: 100%;
+}
+
+/* Make resume upload responsive */
+.resume-upload {
+  min-width: 0;
+  flex-wrap: wrap;
+}
+
+.resume-upload input[type="file"] {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  font-size: 12px;
+}
+
+/* Improve disabled submit button */
+.submit-application:disabled {
+  background: #a5b4fc;
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+/* Improve hover and keyboard accessibility */
+.cancel-button:hover {
+  background: #f3f4f6;
+}
+
+.cancel-button:focus-visible,
+.submit-application:focus-visible,
+.back-to-company:focus-visible {
+  outline: 3px solid #a5b4fc;
+  outline-offset: 3px;
+}
+
+/* Keep long job titles from breaking the layout */
+.apply-job-title > div:last-child {
+  min-width: 0;
+}
+
+.apply-job-title h1 {
+  overflow-wrap: anywhere;
+}
+
+/* Improve small-screen spacing */
+@media (max-width: 600px) {
+  .apply-job-header {
+    padding: 25px 0 32px;
+  }
+
+  .apply-job-main {
+    padding: 28px 0 50px;
+  }
+
+  .form-actions .cancel-button,
+  .form-actions .submit-application {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+/* ========================================
+   STUDENT LOGIN REQUIRED NOTICE
+======================================== */
+
+.student-login-notice {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 28px;
+  margin: 0;
+  overflow: hidden;
+  background: linear-gradient(135deg, #f0f6ff 0%, #ffffff 100%);
+  border: 1px solid #cbdcff;
+  border-left: 5px solid #2563eb;
+  border-radius: 16px;
+  box-shadow: 0 8px 28px rgba(37, 99, 235, 0.08);
+}
+
+.student-login-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 54px;
+  height: 54px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  border-radius: 15px;
+  font-size: 24px;
+  box-shadow: 0 5px 14px rgba(37, 99, 235, 0.22);
+}
+
+.student-login-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.student-login-eyebrow {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.student-login-content h2 {
+  margin: 0 0 12px;
+  color: #172554;
+  font-size: 23px;
+  font-weight: 750;
+  line-height: 1.35;
+}
+
+.student-login-content > p {
+  margin: 0 0 20px;
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.student-login-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 12px 20px;
+  color: #ffffff;
+  background: #2563eb;
+  border: 1px solid #2563eb;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.16);
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.student-login-link:hover {
+  color: #ffffff;
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px rgba(37, 99, 235, 0.24);
+}
+
+.student-login-link:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 4px;
+}
+
+.student-login-footnote {
+  margin-top: 18px !important;
+  margin-bottom: 0 !important;
+  padding-top: 14px;
+  border-top: 1px solid #dbeafe;
+  color: #64748b !important;
+  font-size: 12px !important;
+}
+
+/* ========================================
+   RESPONSIVE LOGIN NOTICE
+======================================== */
+
+@media (max-width: 600px) {
+  .student-login-notice {
+    gap: 13px;
+    padding: 20px 16px;
+    border-radius: 12px;
+  }
+
+  .student-login-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    font-size: 20px;
+  }
+
+  .student-login-content h2 {
+    font-size: 19px;
+  }
+
+  .student-login-content > p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .student-login-link {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    gap: 8px;
+    font-size: 13px;
+  }
+}

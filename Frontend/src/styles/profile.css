@@ -1,0 +1,563 @@
+/* ==================================================
+   CAMPUSHIRE PROFILE
+================================================== */
+
+.profile-page {
+  min-height: 100vh;
+  background: #f8fafc;
+}
+
+.profile-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+/* ==================================================
+   PROFILE HEADER
+================================================== */
+
+.profile-header {
+  padding: 45px 0;
+
+  background:
+    linear-gradient(
+      135deg,
+      #eef2ff,
+      #ffffff,
+      #f5f3ff
+    );
+}
+
+.profile-cover {
+  display: flex;
+  align-items: center;
+
+  gap: 22px;
+
+  padding: 30px;
+
+  background: #ffffff;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+
+  box-shadow:
+    0 8px 30px rgba(15, 23, 42, 0.06);
+}
+
+.profile-avatar {
+  width: 90px;
+  height: 90px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #eef2ff;
+  color: #4f46e5;
+
+  font-size: 35px;
+}
+
+.profile-heading {
+  flex: 1;
+}
+
+.profile-heading h1 {
+  margin: 0 0 8px;
+
+  color: #111827;
+
+  font-size: 28px;
+}
+
+.profile-heading p {
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  margin: 0 0 5px;
+
+  color: #4f46e5;
+
+  font-weight: 600;
+}
+
+.profile-heading span {
+  color: #6b7280;
+
+  font-size: 13px;
+}
+
+.profile-edit-btn {
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  padding: 11px 17px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #4f46e5;
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.profile-edit-btn:hover {
+  background: #4338ca;
+}
+
+
+/* ==================================================
+   MAIN
+================================================== */
+
+.profile-main {
+  padding: 40px 0 80px;
+}
+
+.profile-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, 1fr);
+
+  gap: 25px;
+}
+
+
+/* ==================================================
+   PROFILE CARD
+================================================== */
+
+.profile-card {
+  padding: 28px;
+
+  background: #ffffff;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+
+  box-shadow:
+    0 5px 20px rgba(15, 23, 42, 0.04);
+}
+
+.profile-card-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 25px;
+}
+
+.profile-card-title h2,
+.profile-card h2 {
+  margin: 0;
+
+  color: #111827;
+
+  font-size: 20px;
+}
+
+.profile-card-title svg {
+  color: #4f46e5;
+}
+
+
+/* ==================================================
+   PERSONAL INFORMATION
+================================================== */
+
+.profile-info-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, 1fr);
+
+  gap: 22px;
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+
+  gap: 6px;
+}
+
+.profile-info span {
+  color: #9ca3af;
+
+  font-size: 11px;
+}
+
+.profile-info strong {
+  color: #374151;
+
+  font-size: 14px;
+
+  word-break: break-word;
+}
+
+
+/* ==================================================
+   EDUCATION
+================================================== */
+
+.education-item {
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+}
+
+.education-icon {
+  width: 55px;
+  height: 55px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  border-radius: 12px;
+
+  background: #eef2ff;
+  color: #4f46e5;
+}
+
+.education-item h3 {
+  margin: 0 0 6px;
+
+  color: #111827;
+
+  font-size: 15px;
+}
+
+.education-item p {
+  margin: 0 0 4px;
+
+  color: #6b7280;
+
+  font-size: 13px;
+}
+
+.education-item span {
+  color: #9ca3af;
+
+  font-size: 12px;
+}
+
+
+/* ==================================================
+   SKILLS
+================================================== */
+
+.skills-list {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 10px;
+}
+
+.skills-list span {
+  padding: 8px 13px;
+
+  border-radius: 20px;
+
+  background: #eef2ff;
+  color: #4f46e5;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+/* ==================================================
+   RESUME
+================================================== */
+
+.resume-card {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+}
+
+.resume-card p {
+  margin: 8px 0 0;
+
+  color: #6b7280;
+
+  font-size: 13px;
+
+  line-height: 1.6;
+}
+
+.resume-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  width: fit-content;
+  min-width: 170px;
+  height: 46px;
+
+  padding: 0 20px;
+
+  box-sizing: border-box;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #4f46e5;
+  color: #ffffff;
+
+  text-decoration: none;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  white-space: nowrap;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.resume-btn:hover {
+  background: #4338ca;
+  color: #ffffff;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 6px 15px rgba(79, 70, 229, 0.25);
+}
+
+.resume-btn:active {
+  transform: translateY(0);
+}
+
+.resume-btn svg {
+  flex-shrink: 0;
+  font-size: 14px;
+}
+/* ==================================================
+   QUICK LINKS
+================================================== */
+
+.quick-links > h2 {
+  margin-bottom: 20px;
+}
+
+.quick-links > div {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 12px;
+}
+
+.quick-links a {
+  padding: 10px 15px;
+
+  border-radius: 8px;
+
+  background: #f1f5f9;
+  color: #374151;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  text-decoration: none;
+
+  transition: 0.2s ease;
+}
+
+.quick-links a:hover {
+  background: #4f46e5;
+  color: #ffffff;
+}
+
+
+/* ==================================================
+   RESPONSIVE
+================================================== */
+
+@media (max-width: 800px) {
+
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-cover {
+    align-items: flex-start;
+
+    flex-wrap: wrap;
+  }
+
+  .profile-edit-btn {
+    margin-left: 112px;
+  }
+}
+
+
+@media (max-width: 600px) {
+
+  .profile-container {
+    width: 92%;
+  }
+
+  .profile-header {
+    padding: 25px 0;
+  }
+
+  .profile-cover {
+    padding: 22px;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    text-align: center;
+  }
+
+  .profile-heading p {
+    justify-content: center;
+  }
+
+  .profile-edit-btn {
+    margin-left: 0;
+  }
+
+  .profile-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .resume-card {
+    flex-direction: column;
+
+    align-items: flex-start;
+  }
+
+  .resume-btn {
+    width: 100%;
+
+    justify-content: center;
+  }
+}
+/* ==================================================
+   PROFILE EDIT FORM
+================================================== */
+
+.profile-info label {
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.profile-info input {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 10px 12px;
+
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+
+  background: #ffffff;
+  color: #374151;
+
+  font-family: inherit;
+  font-size: 14px;
+
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.profile-info input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+/* Save button inside the edit form */
+
+.profile-card form > .profile-edit-btn {
+  margin-top: 24px;
+}
+
+/* Better spacing for the profile header */
+
+.profile-heading {
+  min-width: 0;
+}
+
+.profile-heading h1 {
+  overflow-wrap: anywhere;
+}
+
+/* Responsive edit form */
+
+@media (max-width: 600px) {
+  .profile-card {
+    padding: 22px;
+  }
+
+  .profile-info input {
+    font-size: 16px;
+  }
+}
+.profile-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.profile-avatar-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.profile-photo-edit {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 9px 16px;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.profile-photo-edit:hover {
+  background: #1d4ed8;
+}

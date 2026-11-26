@@ -1,0 +1,539 @@
+/* ==================================================
+   CAMPUSHIRE COMPANY DETAILS
+================================================== */
+
+.company-details-page {
+  min-height: 100vh;
+  background: #f8fafc;
+}
+
+.company-details-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+/* ==================================================
+   HERO
+================================================== */
+
+.company-details-hero {
+  padding: 35px 0 55px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #eef2ff,
+      #ffffff,
+      #f5f3ff
+    );
+}
+
+.company-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  margin-bottom: 35px;
+
+  color: #4f46e5;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.company-back-link:hover {
+  color: #3730a3;
+}
+
+.company-profile {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.company-details-logo {
+  width: 105px;
+  height: 105px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #ffffff;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 20px;
+
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+.company-details-logo img {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+}
+
+.company-details-industry {
+  display: inline-block;
+
+  margin-bottom: 8px;
+
+  color: #4f46e5;
+
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.company-profile-info h1 {
+  margin: 0 0 10px;
+
+  color: #111827;
+
+  font-size: clamp(38px, 5vw, 55px);
+  line-height: 1.1;
+}
+
+.company-profile-info p {
+  margin: 0;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  color: #6b7280;
+
+  font-size: 15px;
+}
+
+
+/* ==================================================
+   CONTENT GRID
+================================================== */
+
+.company-details-grid {
+  display: grid;
+
+  grid-template-columns: 1fr 350px;
+
+  gap: 30px;
+
+  padding: 55px 0 80px;
+}
+
+.company-main-content {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+
+/* ==================================================
+   CARDS
+================================================== */
+
+.details-card,
+.company-facts-card,
+.company-hiring-card {
+  background: #ffffff;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 5px 20px rgba(15, 23, 42, 0.04);
+}
+
+.details-card {
+  padding: 30px;
+}
+
+.details-card h2 {
+  margin: 0 0 15px;
+
+  color: #111827;
+
+  font-size: 25px;
+}
+
+.details-card > p {
+  margin: 0 0 15px;
+
+  color: #6b7280;
+
+  line-height: 1.75;
+}
+
+.details-card > p:last-child {
+  margin-bottom: 0;
+}
+
+
+/* ==================================================
+   SECTION HEADING
+================================================== */
+
+.details-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 25px;
+}
+
+.details-section-heading h2 {
+  margin-bottom: 5px;
+}
+
+.details-section-heading p {
+  margin: 0;
+
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.details-section-heading > svg {
+  color: #4f46e5;
+  font-size: 25px;
+}
+
+
+/* ==================================================
+   JOB LIST
+================================================== */
+
+.company-jobs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.company-job-item {
+  padding: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+
+  transition: 0.2s ease;
+}
+
+.company-job-item:hover {
+  border-color: #c7d2fe;
+
+  box-shadow:
+    0 8px 20px rgba(79, 70, 229, 0.07);
+}
+
+.company-job-info h3 {
+  margin: 0 0 10px;
+
+  color: #111827;
+  font-size: 17px;
+}
+
+.company-job-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+
+  margin-bottom: 10px;
+}
+
+.company-job-meta span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.company-job-meta svg {
+  color: #4f46e5;
+}
+
+.company-job-info strong {
+  color: #16a34a;
+  font-size: 13px;
+}
+
+.company-job-apply {
+  flex-shrink: 0;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 10px 17px;
+
+  border-radius: 8px;
+
+  background: #4f46e5;
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition: 0.2s ease;
+}
+
+.company-job-apply:hover {
+  background: #4338ca;
+}
+
+
+/* ==================================================
+   SIDEBAR
+================================================== */
+
+.company-details-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.company-facts-card {
+  padding: 25px;
+}
+
+.company-facts-card h3 {
+  margin: 0 0 22px;
+
+  color: #111827;
+  font-size: 19px;
+}
+
+.company-fact {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+
+  padding: 15px 0;
+
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.company-fact:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.company-fact > svg {
+  margin-top: 3px;
+
+  color: #4f46e5;
+
+  font-size: 16px;
+}
+
+.company-fact div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.company-fact span {
+  color: #9ca3af;
+  font-size: 11px;
+}
+
+.company-fact strong {
+  color: #374151;
+  font-size: 13px;
+}
+
+.company-fact a {
+  color: #4f46e5;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+
+/* ==================================================
+   HIRING CARD
+================================================== */
+
+.company-hiring-card {
+  padding: 28px;
+
+  text-align: center;
+
+  background:
+    linear-gradient(
+      145deg,
+      #4f46e5,
+      #4338ca
+    );
+
+  color: #ffffff;
+
+  border: none;
+}
+
+.company-hiring-card > svg {
+  margin-bottom: 12px;
+  font-size: 30px;
+}
+
+.company-hiring-card h3 {
+  margin: 0 0 10px;
+
+  font-size: 19px;
+}
+
+.company-hiring-card p {
+  margin: 0 0 20px;
+
+  color: #e0e7ff;
+
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.company-hiring-card a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 10px 17px;
+
+  border-radius: 8px;
+
+  background: #ffffff;
+  color: #4f46e5;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  text-decoration: none;
+}
+
+
+/* ==================================================
+   NOT FOUND
+================================================== */
+
+.company-not-found {
+  min-height: 70vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  background: #f8fafc;
+}
+
+.company-not-found > svg {
+  color: #4f46e5;
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.company-not-found h1 {
+  margin: 0 0 10px;
+  color: #111827;
+}
+
+.company-not-found p {
+  color: #6b7280;
+}
+
+.company-not-found a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  margin-top: 15px;
+
+  padding: 11px 18px;
+
+  border-radius: 8px;
+
+  background: #4f46e5;
+  color: #ffffff;
+
+  text-decoration: none;
+  font-weight: 700;
+}
+
+
+/* ==================================================
+   RESPONSIVE
+================================================== */
+
+@media (max-width: 900px) {
+
+  .company-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .company-details-sidebar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .company-details-container {
+    width: 92%;
+  }
+
+  .company-details-hero {
+    padding: 25px 0 40px;
+  }
+
+  .company-profile {
+    align-items: flex-start;
+  }
+
+  .company-details-logo {
+    width: 75px;
+    height: 75px;
+    flex-shrink: 0;
+  }
+
+  .company-details-logo img {
+    width: 52px;
+    height: 52px;
+  }
+
+  .company-profile-info h1 {
+    font-size: 34px;
+  }
+
+  .company-details-grid {
+    padding-top: 35px;
+  }
+
+  .details-card {
+    padding: 22px;
+  }
+
+  .company-job-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .company-job-apply {
+    width: 100%;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+
+  .company-details-sidebar {
+    display: flex;
+  }
+}

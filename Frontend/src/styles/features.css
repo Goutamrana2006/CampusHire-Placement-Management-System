@@ -1,0 +1,134 @@
+/* ==================================================
+   WHY CAMPUSHIRE
+================================================== */
+
+.features-section {
+  width: 90%;
+  max-width: 1200px;
+
+  margin: 80px auto;
+}
+
+.features-section h2 {
+  margin-bottom: 40px;
+
+  text-align: center;
+
+  font-size: 32px;
+
+  color: #111827;
+}
+
+
+/* ==================================================
+   FEATURES GRID
+================================================== */
+
+.features-grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 25px;
+}
+
+
+/* ==================================================
+   FEATURE CARD
+================================================== */
+
+.feature-card {
+  padding: 30px 25px;
+
+  background: #ffffff;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 14px;
+
+  text-align: center;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+
+  transition: all 0.25s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+
+  border-color: #c7d2fe;
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+
+/* ==================================================
+   ICON
+================================================== */
+
+.feature-icon {
+  width: 65px;
+  height: 65px;
+
+  margin: 0 auto 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #eef2ff;
+
+  border-radius: 50%;
+
+  font-size: 30px;
+}
+
+
+/* ==================================================
+   TEXT
+================================================== */
+
+.feature-card h3 {
+  margin: 0 0 12px;
+
+  font-size: 19px;
+
+  color: #111827;
+}
+
+.feature-card p {
+  margin: 0;
+
+  color: #6b7280;
+
+  font-size: 14px;
+
+  line-height: 1.6;
+}
+
+
+/* ==================================================
+   RESPONSIVE
+================================================== */
+
+@media (max-width: 1000px) {
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .features-section {
+    width: 92%;
+
+    margin: 50px auto;
+  }
+
+  .features-section h2 {
+    font-size: 26px;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+}
