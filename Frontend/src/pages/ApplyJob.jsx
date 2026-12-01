@@ -19,8 +19,8 @@ import {
 
 import { jobs as sampleJobs } from "../data/jobs";
 import "../styles/apply-job.css";
-
-const API_URL = "http://localhost:5000/api";
+import API_BASE_URL from "../config/api";
+const API_URL = API_BASE_URL;
 const CURRENT_USER_KEY = "campusHireCurrentUser";
 const TOKEN_KEY = "campusHireToken";
 const MAX_RESUME_SIZE = 5 * 1024 * 1024;

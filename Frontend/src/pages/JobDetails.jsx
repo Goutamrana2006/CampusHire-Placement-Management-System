@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import "./JobDetails.css";
-
-const API_URL = "http://localhost:5000/api/jobs";
+import API_BASE_URL from "../config/api";
+const API_URL = `${API_BASE_URL}/jobs`;
 
 function JobDetails() {
   const { id } = useParams();

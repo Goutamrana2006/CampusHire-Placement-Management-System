@@ -1,7 +1,8 @@
-
 const mongoose = require("mongoose");
 const bcrypt = require("bcryptjs");
-require("dotenv").config();
+require("dotenv").config({
+  path: require("path").join(__dirname, "../.env"),
+});
 
 const User = require("../models/User");
 
@@ -37,22 +38,42 @@ const createAdmin = async () => {
     await mongoose.connect(MONGO_URI);
     console.log("MongoDB connected.");
 
-    // Never overwrite an existing account.
-    const existingUser = await User.findOne({ email });
+    // Find existing Admin account
+    const existingAdmin = await User.findOne({ role: "Admin" });
 
-    if (existingUser) {
-      if (existingUser.role === "Admin") {
-        console.log("An Admin account with this email already exists.");
-        return;
-      }
+    // Check whether the configured email belongs to another account
+    const emailUser = await User.findOne({ email });
 
+    if (emailUser && emailUser.role !== "Admin") {
       throw new Error(
-        "This email already belongs to another account. Use a new email."
+        "This email already belongs to another account. Choose a different email."
       );
     }
 
+    // Hash password
     const hashedPassword = await bcrypt.hash(ADMIN_PASSWORD, 12);
 
+    // Update existing Admin
+    if (existingAdmin) {
+      existingAdmin.name = name;
+      existingAdmin.email = email;
+      existingAdmin.password = hashedPassword;
+      existingAdmin.phone = "";
+      existingAdmin.location = "India";
+      existingAdmin.organization = "CampusHire Administration";
+
+      await existingAdmin.save();
+
+      console.log("--------------------------------");
+      console.log("Existing Admin account updated!");
+      console.log("Admin email:", email);
+      console.log("Admin password updated and hashed.");
+      console.log("--------------------------------");
+
+      return;
+    }
+
+    // Create new Admin if one doesn't exist
     await User.create({
       name,
       email,
@@ -63,9 +84,12 @@ const createAdmin = async () => {
       organization: "CampusHire Administration",
     });
 
-    console.log("Admin account created successfully.");
-    console.log(`Admin email: ${email}`);
-    console.log("You can now log in through the CampusHire login page.");
+    console.log("--------------------------------");
+    console.log("Admin account created successfully!");
+    console.log("Admin email:", email);
+    console.log("Password securely hashed.");
+    console.log("--------------------------------");
+
   } catch (error) {
     console.error("Admin setup failed:", error.message);
     process.exitCode = 1;

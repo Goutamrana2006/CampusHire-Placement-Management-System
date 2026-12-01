@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import "../styles/Jobs.css";
-
-const API_URL = "http://localhost:5000/api/jobs";
+import API_BASE_URL from "../config/api";
+const API_URL = `${API_BASE_URL}/jobs`;
 const JOBS_PER_PAGE = 6;
 
 function isValidMongoId(id) {

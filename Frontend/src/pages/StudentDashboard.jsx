@@ -14,11 +14,11 @@ import {
 
 import { jobs } from "../data/jobs";
 import "../styles/student-dashboard.css";
-
+import API_BASE_URL from "../config/api";
 const USER_KEY = "campusHireCurrentUser";
 const USERS_KEY = "campusHireUsers";
 const TOKEN_KEY = "campusHireToken";
-const API_URL = "http://localhost:5000/api";
+const API_URL = API_BASE_URL;
 const MAX_PHOTO_SIZE = 2 * 1024 * 1024;
 
 function getStoredData(key, fallback) {

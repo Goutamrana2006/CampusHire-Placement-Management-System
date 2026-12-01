@@ -17,8 +17,8 @@ import {
 } from "react-icons/fa";
 
 import "../styles/recruiter-jobs.css";
-
-const API_URL = "http://localhost:5000/api/jobs";
+import API_BASE_URL from "../config/api";
+const API_URL = `${API_BASE_URL}/jobs`;
 const USER_KEY = "campusHireCurrentUser";
 const EMPTY_FORM = {
   jobTitle: "",

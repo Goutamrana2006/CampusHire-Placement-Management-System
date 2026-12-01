@@ -14,8 +14,9 @@ import {
 } from "react-icons/fa";
 
 import "../styles/register.css";
+import API_BASE_URL from "../config/api";
 
-const API_URL = "http://localhost:5000/api/auth";
+const API_URL = `${API_BASE_URL}/auth`;
 
 function Register() {
   const navigate = useNavigate();
