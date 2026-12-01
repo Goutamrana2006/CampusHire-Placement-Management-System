@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import "../styles/Jobs.css";
+import "../styles/jobs.css";
 import API_BASE_URL from "../config/api";
 const API_URL = `${API_BASE_URL}/jobs`;
 const JOBS_PER_PAGE = 6;
